@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core College</title>
+    <link rel="stylesheet" href="web.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" 
+          integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" 
+          referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!--Header--> 
+    <section class="sub-header">
+        <nav>
+            <a href="web.html"><img src="core.png" alt="Logo"></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>ABOUT US</h1>
+    </section>
+
+   <section class="about-us">
+    <div class="row">
+        <div class="about-col">
+            <h1>We are the World's Biggest University</h1>
+            <p>Here, we are committed to fostering a community of innovation, inclusivity, and academic excellence. Our university is a place where students 
+                are encouraged to challenge boundaries, think critically, and collaborate across disciplines. With a vibrant campus, dedicated faculty, and 
+                cutting-edge facilities, we provide an environment that empowers students to shape their futures and make a meaningful impact in the world.</p>
+            <a href="" class="hero-btn pink-btn">Explore Now</a>
+        </div>
+        <div class="about-col">
+            <img src="about.jpg" alt="about">
+        </div>
+    </div>
+   </section>
+
+    <!--footer--> 
+    <section class="footer">
+        <h4>ABOUT US</h4>
+        <p>At Core University, we're committed to unlocking your potential. 
+            From groundbreaking research to global opportunities, discover what makes us unique.<br> 
+            Dive into a diverse learning environment dedicated to empowering students to challenge themselves and the world.</p>
+            <div class="icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>
+    </section>
+    
+<!--Javascript for toggle menu-->
+    <script>
+        var navlinks = document.getElementById("navlinks");
+        function showMenu(){
+            navlinks.style.right = "0";
+        }
+        function hideMenu(){
+            navlinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

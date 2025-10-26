@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core College</title>
+    <link rel="stylesheet" href="web.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--Header-->
+    <section class="sub-header">
+        <nav>
+            <a href="web.html"><img src="core.png" alt="Logo"></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Certificates & Online Program For 2024</h1>
+    </section>
+
+    <!--blog-content-->
+    <section class="blog-content">
+        <div class="row">
+            <div class="blog-left">
+                <img src="cert.jpg" alt="cert">
+                <h2>Our Certificates & Online Program For 2024</h2>
+                <p>In today's fast-paced world, upskilling and continuous learning have become essential. Whether you're looking to enhance your career or explore a new field, our online certificate programs offer an accessible, flexible way to reach your goals without putting your life on hold. Designed in collaboration with industry experts, our programs ensure that the content is relevant and up-to-date, helping you learn practical skills and concepts that employers are looking for. This gives you a competitive edge in today’s job<br><br>
+                    Our online programs are structured to fit into your busy schedule, offering you the flexibility to study at your own pace from anywhere in the world. Whether you’re working full-time, balancing family responsibilities, or pursuing other personal commitments, our programs are designed to accommodate your lifestyle. The best part is that you’ll receive expert guidance from faculty who bring real-world experience into the virtual classroom, along with access to dedicated advisors who can support you every step of the way.<br><br>
+                    What's more, our certificate programs are fast and focused. Unlike traditional degree programs, certificates typically take less time to complete, allowing you to gain valuable knowledge and credentials quickly. This makes our programs an ideal choice for those who want to enhance their skills and improve their employability in a short timeframe. Many of our programs can be completed in just a few months, and they offer a comprehensive learning experience that includes practical assignments, case studies, and capstone projects to ensure you graduate with a strong portfolio of work.<br><br>
+                    We offer a wide range of certificate programs, including areas like Data Science and Analytics, Digital Marketing, Healthcare Management, Project Management, Cybersecurity, and Business and Entrepreneurship. No matter which program you choose, you can rest assured that you’ll gain the expertise needed to excel in your career.
+                    Getting started is simple. Just visit our website, browse our online certificate programs, and select the one that best aligns with your career goals. Our admissions team is here to help guide you through the application process and assist you in finding the perfect program for your needs.<br><br>
+                    We are proud of our graduates who have successfully transitioned into new careers or advanced in their current roles after completing our certificate programs. You can read their stories on our success page to see how our online certificates have made a difference in their lives.
+                    If you're ready to take the next step in your career, our online certificate programs are the perfect way to gain new skills and boost your professional prospects without disrupting your daily routine. Explore our offerings today and find a program that will help you achieve your personal and professional goals.
+                    </p>
+            </div>
+            <div class="blog-right">
+                <h3>Post Categories</h3>
+                <div>
+                    <span>Business Analytics</span>
+                    <span>21</span>
+                </div>
+                <div>
+                    <span>Data Science</span>
+                    <span>28</span>
+                </div>
+                <div>
+                    <span>Machine Learning</span>
+                    <span>15</span>
+                </div>
+                <div>
+                    <span>Computer Science</span>
+                    <span>34</span>
+                </div>
+                <div>
+                    <span>Journalism</span>
+                    <span>22</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--footer-->
+    <section class="footer">
+        <h4>ABOUT US</h4>
+        <p>At Core University, we're committed to unlocking your potential. 
+            From groundbreaking research to global opportunities, discover what makes us unique.<br> 
+            Dive into a diverse learning environment dedicated to empowering students to challenge themselves and the world.</p>
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+    </section>
+
+    <!--Javascript for toggle menu-->
+    <script>
+        var navlinks = document.getElementById("navlinks");
+        function showMenu() {
+            navlinks.style.right = "0";
+        }
+        function hideMenu() {
+            navlinks.style.right = "-200px";
+        }
+    </script>
+</body>
+
+</html>

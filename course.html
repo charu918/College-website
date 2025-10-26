@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core College</title>
+    <link rel="stylesheet" href="web.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" 
+          integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" 
+          referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!--Header--> 
+    <section class="sub-header">
+        <nav>
+            <a href="web.html"><img src="core.png" alt="Logo"></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>OUR COURSES</h1>
+    </section>
+
+    <!--Course-->    
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>Here, education goes beyond the classroom, creating an immersive experience that prepares you for tomorrow's challenges.</p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Our Intermediate programs provide a strong foundation for students moving from high school to higher education. With a focus on core academic 
+                    subjects and practical knowledge, these programs are designed to prepare students for advanced studies and to explore diverse fields of interest.</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Here, Our Degree programs offer in-depth, specialized education across a wide range of disciplines. Students gain theoretical insights, 
+                    practical skills, and hands-on experience that equip them for their future careers. Each degree is designed to foster critical thinking 
+                    and professional expertise.</p>
+            </div>
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>Our Postgraduate programs are tailored for advanced study and research, offering a deeper dive into specialized areas. With access to 
+                    expert faculty and state-of-the-art facilities, students engage in rigorous coursework and innovative research to expand their knowledge and
+                     impact in their chosen fields.</p>
+            </div>
+        </div>
+    </section>
+
+        <!--facilities--> 
+        <section class="facilities">
+            <h1>Our Facilities</h1>
+            <p>Your journey to excellence starts here. Explore our vibrant community, world-class faculty, and state-of-the-art facilities.</p>
+    
+            <div class="row">
+                <div class="facilities-col">
+                    <img src="lib.jpg" alt="library">
+                    <h3>World Class library</h3>
+                    <p>Dive into endless resources, quiet study spaces, and collaborative zones for all your learning needs.</p>
+                </div>
+                <div class="facilities-col">
+                    <img src="sport.png" alt="sport">
+                    <h3>Largest Play Ground</h3>
+                    <p>Enjoy our state-of-the-art sports facilities and open spaces designed for all levels of play.</p>
+                </div>
+                <div class="facilities-col">
+                    <img src="cafe.png" alt="cafe">
+                    <h3>Tasty and Healthy Food</h3>
+                    <p>Enjoy a range of delicious and nutritious options in a space that brings everyone together.</p>
+                </div>
+            </div>
+        </section>
+
+    <!--footer--> 
+    <section class="footer">
+        <h4>ABOUT US</h4>
+        <p>At Core University, we're committed to unlocking your potential. 
+            From groundbreaking research to global opportunities, discover what makes us unique.<br> 
+            Dive into a diverse learning environment dedicated to empowering students to challenge themselves and the world.</p>
+            <div class="icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>
+    </section>
+    
+<!--Javascript for toggle menu-->
+    <script>
+        var navlinks = document.getElementById("navlinks");
+        function showMenu(){
+            navlinks.style.right = "0";
+        }
+        function hideMenu(){
+            navlinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
